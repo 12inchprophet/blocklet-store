@@ -136,7 +136,7 @@ overrides:
 
 patchedDependencies:
   '@abtnode/util@1.17.12':
-    hash: 55f196852f5bbd6d565fa9a18893a84c0258ed3c7e036da27ae99bdf040b34c7
+    hash: n5bmzbfx3ghuwdig66peql5wqe
     path: patches/@abtnode__util@1.17.12.patch
 
 importers:
@@ -220,7 +220,7 @@ importers:
         version: 1.29.27
       '@arcblock/did-connect-react':
         specifier: ^3.5.3
-        version: 3.5.3(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+        version: 3.5.3(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@arcblock/did-connect-storage-nedb':
         specifier: ^1.8.0
         version: 1.8.0
@@ -244,7 +244,7 @@ importers:
         version: 3.5.3
       '@arcblock/ux':
         specifier: ^3.5.3
-        version: 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+        version: 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@arcblock/validator':
         specifier: 1.29.27
         version: 1.29.27
@@ -256,7 +256,7 @@ importers:
         version: 1.29.27
       '@blocklet/discuss-kit':
         specifier: ^2.6.24
-        version: 2.6.24(7ca532e225566ff2dd768ea9e0f72bfe)
+        version: 2.6.24(lqptn7phigylblest7xd2nw36y)
       '@blocklet/images':
         specifier: 1.17.12
         version: 1.17.12
@@ -295,7 +295,7 @@ importers:
         version: 1.17.12
       '@blocklet/ui-react':
         specifier: ^3.5.3
-        version: 3.5.3(9a93716c9d9c008ec8f414be03f32346)
+        version: 3.5.3(sem6r5r2qxqby4bu7b5a4usv3u)
       '@blocklet/util':
         specifier: workspace:^
         version: link:../../packages/util
@@ -754,7 +754,7 @@ importers:
     devDependencies:
       '@arcblock/did-connect-react':
         specifier: ^3.5.3
-        version: 3.5.3(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+        version: 3.5.3(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@arcblock/eslint-config':
         specifier: ^0.3.3
         version: 0.3.3(@types/eslint@8.56.10)(@typescript-eslint/eslint-plugin@7.14.1(@typescript-eslint/parser@8.7.0(eslint@8.57.0)(typescript@5.8.3))(eslint@8.57.0)(typescript@5.8.3))(@typescript-eslint/parser@8.7.0(eslint@8.57.0)(typescript@5.8.3))(eslint@8.57.0)(jest@28.1.3(@types/node@18.19.34)(ts-node@10.9.2(@types/node@18.19.34)(typescript@5.8.3)))(prettier@3.4.2)(react@19.1.0)(typescript@5.8.3)
@@ -763,7 +763,7 @@ importers:
         version: 0.3.3(@types/eslint@8.56.10)(eslint-plugin-import@2.29.1(@typescript-eslint/parser@8.7.0(eslint@8.57.0)(typescript@5.8.3))(eslint@8.57.0))(eslint@8.57.0)(jest@28.1.3(@types/node@18.19.34)(ts-node@10.9.2(@types/node@18.19.34)(typescript@5.8.3)))(prettier@3.4.2)(react@19.1.0)(typescript@5.8.3)
       '@arcblock/ux':
         specifier: ^3.5.3
-        version: 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+        version: 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@blocklet/list':
         specifier: workspace:^
         version: link:../../packages/list
@@ -772,7 +772,7 @@ importers:
         version: 1.17.12
       '@blocklet/ui-react':
         specifier: ^3.5.3
-        version: 3.5.3(9a93716c9d9c008ec8f414be03f32346)
+        version: 3.5.3(sem6r5r2qxqby4bu7b5a4usv3u)
       '@blocklet/util':
         specifier: workspace:^
         version: link:../../packages/util
@@ -889,7 +889,7 @@ importers:
     dependencies:
       '@arcblock/did-connect-react':
         specifier: ^3.5.3
-        version: 3.5.3(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+        version: 3.5.3(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@arcblock/icons':
         specifier: ^3.5.3
         version: 3.5.3(react@19.1.0)
@@ -901,13 +901,13 @@ importers:
         version: 3.5.3
       '@arcblock/ux':
         specifier: ^3.5.3
-        version: 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+        version: 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@blocklet/js-sdk':
         specifier: 1.17.12
         version: 1.17.12
       '@blocklet/ui-react':
         specifier: ^3.5.3
-        version: 3.5.3(9a93716c9d9c008ec8f414be03f32346)
+        version: 3.5.3(sem6r5r2qxqby4bu7b5a4usv3u)
       '@blocklet/util':
         specifier: workspace:^
         version: link:../util
@@ -6584,6 +6584,7 @@ packages:
 
   '@ungap/structured-clone@1.2.0':
     resolution: {integrity: sha512-zuVdFrMJiuCDQUMCzQaD6KL28MjnqqN8XnAqiEq9PNm/hCPTSGfrXCOfwj1ow4LFb/tNymJPwsNbVePc1xFqrQ==}
+    deprecated: Potential CWE-502 - Update to 1.3.1 or higher
 
   '@ungap/with-resolvers@0.1.0':
     resolution: {integrity: sha512-g7f0IkJdPW2xhY7H4iE72DAsIyfuwEFc6JWc2tYFwKDMWWAF699vGjrM348cwQuOXgHpe1gWFe+Eiyjx/ewvvw==}
@@ -17266,6 +17267,7 @@ packages:
 
   uuid@10.0.0:
     resolution: {integrity: sha512-8XkAphELsDnEGrDxUOHB3RGvXz6TeuYSGEZBOjtTtPm2lwhGBjLgOzLHB63IUWfBpNucQjND6d3AOudO+H3RWQ==}
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
   uuid@11.1.0:
@@ -17274,16 +17276,17 @@ packages:
 
   uuid@3.3.2:
     resolution: {integrity: sha512-yXJmeNaw3DnnKAOKJE51sL/ZaYfWJRl1pK9dr19YFCu0ObS231AB1/LbqTKRAQ5kw8A90rA6fr4riOUpTZvQZA==}
-    deprecated: Please upgrade  to version 7 or higher.  Older versions may use Math.random() in certain circumstances, which is known to be problematic.  See https://v8.dev/blog/math-random for details.
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
   uuid@3.4.0:
     resolution: {integrity: sha512-HjSDRw6gZE5JMggctHBcjVak08+KEVhSIiDzFnT9S9aegmp85S/bReBVTb4QTFaRNptJ9kuYaNhnbNEOkbKb/A==}
-    deprecated: Please upgrade  to version 7 or higher.  Older versions may use Math.random() in certain circumstances, which is known to be problematic.  See https://v8.dev/blog/math-random for details.
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
   uuid@8.3.2:
     resolution: {integrity: sha512-+NYs2QeMWy+GWFOEm9xnn6HCDp0l7QBD7ml8zLUmJ+93Q5NF0NocErnwkTkXVFNiX3/fpC6afS8Dhb/gz7R7eg==}
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
   uuidv4@2.0.0:
@@ -18075,7 +18078,7 @@ snapshots:
   '@abtnode/logger@1.17.12':
     dependencies:
       '@abtnode/constant': 1.17.12
-      '@abtnode/util': 1.17.12(patch_hash=55f196852f5bbd6d565fa9a18893a84c0258ed3c7e036da27ae99bdf040b34c7)
+      '@abtnode/util': 1.17.12(patch_hash=n5bmzbfx3ghuwdig66peql5wqe)
       '@abtnode/winston-daily-rotate-file': 5.0.1(winston@3.13.0)
       debug: 4.4.3(supports-color@5.5.0)
       fast-safe-stringify: 2.1.1
@@ -18090,7 +18093,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@abtnode/util@1.17.12(patch_hash=55f196852f5bbd6d565fa9a18893a84c0258ed3c7e036da27ae99bdf040b34c7)':
+  '@abtnode/util@1.17.12(patch_hash=n5bmzbfx3ghuwdig66peql5wqe)':
     dependencies:
       '@abtnode/constant': 1.17.12
       '@abtnode/db-cache': 1.17.12
@@ -19073,13 +19076,13 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@arcblock/did-connect-react@3.5.3(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)':
+  '@arcblock/did-connect-react@3.5.3(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)':
     dependencies:
       '@arcblock/bridge': 3.5.3
       '@arcblock/did': 1.29.27
       '@arcblock/icons': 3.5.3(react@19.1.0)
       '@arcblock/react-hooks': 3.5.3
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@arcblock/ws': 1.29.27
       '@blocklet/constant': 1.17.12
       '@blocklet/js-sdk': 1.17.12
@@ -19131,13 +19134,13 @@ snapshots:
 
   '@arcblock/did-connect-storage@1.8.0': {}
 
-  '@arcblock/did-connect@2.13.70(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)':
+  '@arcblock/did-connect@2.13.70(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)':
     dependencies:
       '@arcblock/bridge': 2.13.70
       '@arcblock/did': 1.29.27
       '@arcblock/icons': 3.5.3(react@19.1.0)
       '@arcblock/react-hooks': 3.5.3
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@arcblock/ws': 1.29.27
       '@blocklet/js-sdk': 1.17.12
       '@blocklet/theme': 3.5.3
@@ -19615,88 +19618,7 @@ snapshots:
 
   '@arcblock/sdk-util@0.36.4': {}
 
-  '@arcblock/ux@3.5.3(a5670abfccf2dcf27a3225f49deba85a)':
-    dependencies:
-      '@arcblock/bridge': 3.5.3
-      '@arcblock/did': 1.29.27
-      '@arcblock/did-motif': 1.1.14
-      '@arcblock/icons': 3.5.3(react@19.1.0)
-      '@arcblock/nft-display': 3.5.3
-      '@arcblock/react-hooks': 3.5.3
-      '@blocklet/js-sdk': 1.17.12(debug@4.4.3)
-      '@blocklet/theme': 3.5.3
-      '@emotion/react': 11.14.0(@types/react@19.1.8)(react@19.1.0)
-      '@emotion/styled': 11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0)
-      '@fontsource/roboto': 5.1.1
-      '@fontsource/ubuntu-mono': 5.2.6
-      '@iconify-icons/logos': 1.2.36
-      '@iconify-icons/material-symbols': 1.2.58
-      '@iconify-icons/mdi': 1.2.48
-      '@iconify-icons/tabler': 1.2.95
-      '@iconify/react': 5.2.1(react@19.1.0)
-      '@mui/icons-material': 7.2.0(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react@19.1.0)
-      '@mui/material': 7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      '@mui/utils': 5.17.1(@types/react@19.1.8)(react@19.1.0)
-      '@ocap/mcrypto': 1.29.27
-      '@solana/qr-code-styling': 1.6.0
-      '@types/dompurify': 3.2.0
-      '@types/mui-datatables': 4.3.12(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      ahooks: 3.8.5(react@19.1.0)
-      awesome-phonenumber: 7.5.0
-      axios: 1.15.2(debug@4.4.3)
-      base64-url: 2.3.3
-      color-convert: 3.1.0
-      copy-to-clipboard: 3.3.3
-      d3-geo: 1.12.1
-      dayjs: 1.11.13
-      debug: 4.4.3(supports-color@5.5.0)
-      devices.css: 0.1.15
-      dompurify: 3.4.1
-      highlight.js: 11.11.1
-      iconify-icon: 1.0.8
-      iconify-icons-material-symbols-400: 0.0.1
-      is-svg: 4.4.0
-      js-cookie: 2.2.1
-      lodash: 4.18.1
-      mui-datatables: 4.3.0(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@mui/icons-material@7.2.0(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      notistack: 2.0.8(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      p-retry: 6.2.1
-      pako: 2.1.0
-      qrcode.react: 3.2.0(react@19.1.0)
-      react: 19.1.0
-      react-cookie-consent: 6.4.1(react@19.1.0)
-      react-error-boundary: 3.1.4(react@19.1.0)
-      react-ga4: 2.1.0
-      react-helmet: 6.1.0(react@19.1.0)
-      react-international-phone: 3.1.2(react@19.1.0)
-      react-intersection-observer: 8.34.0(react@19.1.0)
-      react-lottie-player: 1.5.6(react@19.1.0)
-      react-player: 1.15.3(react@19.1.0)
-      react-router-dom: 6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      react-shadow: 19.1.0(prop-types@15.8.1)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      react-share: 5.1.0(react@19.1.0)
-      react-svg: 16.3.0(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      react-use: 17.6.0(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      rebound: 0.1.0
-      semver: 7.7.2
-      topojson-client: 3.1.0
-      type-fest: 4.41.0
-      validator: 13.15.35
-      versor: 0.0.4
-      webfontloader: 1.6.28
-      zustand: 5.0.5(@types/react@19.1.8)(immer@10.1.3)(react@19.1.0)(use-sync-external-store@1.5.0(react@19.1.0))
-    transitivePeerDependencies:
-      - '@emotion/server'
-      - '@mui/material-pigment-css'
-      - '@types/react'
-      - bluebird
-      - immer
-      - prop-types
-      - react-dom
-      - supports-color
-      - use-sync-external-store
-
-  '@arcblock/ux@3.5.3(ab558533d29b4690f407a7db5f670872)':
+  '@arcblock/ux@3.5.3(ecli3wbbd7upyta554opqqzyby)':
     dependencies:
       '@arcblock/bridge': 3.5.3
       '@arcblock/did': 1.29.27
@@ -19777,7 +19699,88 @@ snapshots:
       - supports-color
       - use-sync-external-store
 
-  '@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)':
+  '@arcblock/ux@3.5.3(jeg4xxyb4d2utg2vvrbqyyzhum)':
+    dependencies:
+      '@arcblock/bridge': 3.5.3
+      '@arcblock/did': 1.29.27
+      '@arcblock/did-motif': 1.1.14
+      '@arcblock/icons': 3.5.3(react@19.1.0)
+      '@arcblock/nft-display': 3.5.3
+      '@arcblock/react-hooks': 3.5.3
+      '@blocklet/js-sdk': 1.17.12(debug@4.4.3)
+      '@blocklet/theme': 3.5.3
+      '@emotion/react': 11.14.0(@types/react@19.1.8)(react@19.1.0)
+      '@emotion/styled': 11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0)
+      '@fontsource/roboto': 5.1.1
+      '@fontsource/ubuntu-mono': 5.2.6
+      '@iconify-icons/logos': 1.2.36
+      '@iconify-icons/material-symbols': 1.2.58
+      '@iconify-icons/mdi': 1.2.48
+      '@iconify-icons/tabler': 1.2.95
+      '@iconify/react': 5.2.1(react@19.1.0)
+      '@mui/icons-material': 7.2.0(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react@19.1.0)
+      '@mui/material': 7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@mui/utils': 5.17.1(@types/react@19.1.8)(react@19.1.0)
+      '@ocap/mcrypto': 1.29.27
+      '@solana/qr-code-styling': 1.6.0
+      '@types/dompurify': 3.2.0
+      '@types/mui-datatables': 4.3.12(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      ahooks: 3.8.5(react@19.1.0)
+      awesome-phonenumber: 7.5.0
+      axios: 1.15.2(debug@4.4.3)
+      base64-url: 2.3.3
+      color-convert: 3.1.0
+      copy-to-clipboard: 3.3.3
+      d3-geo: 1.12.1
+      dayjs: 1.11.13
+      debug: 4.4.3(supports-color@5.5.0)
+      devices.css: 0.1.15
+      dompurify: 3.4.1
+      highlight.js: 11.11.1
+      iconify-icon: 1.0.8
+      iconify-icons-material-symbols-400: 0.0.1
+      is-svg: 4.4.0
+      js-cookie: 2.2.1
+      lodash: 4.18.1
+      mui-datatables: 4.3.0(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@mui/icons-material@7.2.0(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      notistack: 2.0.8(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      p-retry: 6.2.1
+      pako: 2.1.0
+      qrcode.react: 3.2.0(react@19.1.0)
+      react: 19.1.0
+      react-cookie-consent: 6.4.1(react@19.1.0)
+      react-error-boundary: 3.1.4(react@19.1.0)
+      react-ga4: 2.1.0
+      react-helmet: 6.1.0(react@19.1.0)
+      react-international-phone: 3.1.2(react@19.1.0)
+      react-intersection-observer: 8.34.0(react@19.1.0)
+      react-lottie-player: 1.5.6(react@19.1.0)
+      react-player: 1.15.3(react@19.1.0)
+      react-router-dom: 6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      react-shadow: 19.1.0(prop-types@15.8.1)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      react-share: 5.1.0(react@19.1.0)
+      react-svg: 16.3.0(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      react-use: 17.6.0(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      rebound: 0.1.0
+      semver: 7.7.2
+      topojson-client: 3.1.0
+      type-fest: 4.41.0
+      validator: 13.15.35
+      versor: 0.0.4
+      webfontloader: 1.6.28
+      zustand: 5.0.5(@types/react@19.1.8)(immer@10.1.3)(react@19.1.0)(use-sync-external-store@1.5.0(react@19.1.0))
+    transitivePeerDependencies:
+      - '@emotion/server'
+      - '@mui/material-pigment-css'
+      - '@types/react'
+      - bluebird
+      - immer
+      - prop-types
+      - react-dom
+      - supports-color
+      - use-sync-external-store
+
+  '@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4)':
     dependencies:
       '@arcblock/bridge': 3.5.3
       '@arcblock/did': 1.29.27
@@ -21637,7 +21640,7 @@ snapshots:
   '@blocklet/ai-kit@0.1.79(@mui/utils@5.17.1(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(encoding@0.1.13)(prop-types@15.8.1)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(sqlite3@5.1.7)(use-sync-external-store@1.5.0(react@19.1.0))(zod@3.25.76)':
     dependencies:
       '@arcblock/did': 1.29.27
-      '@arcblock/ux': 3.5.3(ab558533d29b4690f407a7db5f670872)
+      '@arcblock/ux': 3.5.3(ecli3wbbd7upyta554opqqzyby)
       '@blocklet/logger': 1.17.12
       '@blocklet/payment-js': 1.27.1
       '@blocklet/sdk': 1.17.12
@@ -21697,21 +21700,21 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@blocklet/ai-runtime@0.4.256(444d81f67678905dadde6792025df8a4)':
+  '@blocklet/ai-runtime@0.4.256(iltfxzc435itnj5dcfzdkgnmp4)':
     dependencies:
       '@abtnode/client': 1.16.48
-      '@arcblock/did-connect': 2.13.70(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+      '@arcblock/did-connect': 2.13.70(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@blocklet/ai-kit': 0.1.79(@mui/utils@5.17.1(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(encoding@0.1.13)(prop-types@15.8.1)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(sqlite3@5.1.7)(use-sync-external-store@1.5.0(react@19.1.0))(zod@3.25.76)
       '@blocklet/co-git': 0.4.256(react@19.1.0)
       '@blocklet/constant': 1.17.12
       '@blocklet/dataset-sdk': 0.4.256
       '@blocklet/js-sdk': 1.17.12
       '@blocklet/logger': 1.17.12
-      '@blocklet/pages-kit': 0.7.37(0820374ce015f3405baf96a830e33d01)
+      '@blocklet/pages-kit': 0.7.37(2qkrf46vvhovvlpfb35bi7lati)
       '@blocklet/quickjs': 0.4.256
       '@blocklet/sdk': 1.17.12
-      '@blocklet/uploader': 0.3.19(9a93716c9d9c008ec8f414be03f32346)
+      '@blocklet/uploader': 0.3.19(sem6r5r2qxqby4bu7b5a4usv3u)
       '@emotion/css': 11.13.5
       '@emotion/react': 11.14.0(@types/react@19.1.8)(react@19.1.0)
       '@iconify-icons/tabler': 1.2.95
@@ -21826,21 +21829,21 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@blocklet/ai-runtime@0.7.12(3686904d7d2f54d3de2f4f92f7eb9b08)':
+  '@blocklet/ai-runtime@0.7.12(dxulxb3ztloltn7rd7zuhijosa)':
     dependencies:
       '@abtnode/client': 1.16.49-beta-20250819-084933-3bcbd851
-      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
-      '@blocklet/aigne-hub': 0.7.14(@mui/utils@5.17.1(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(encoding@0.1.13)(prop-types@15.8.1)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(sqlite3@5.1.7)(use-sync-external-store@1.5.0(react@19.1.0))(zod@3.25.76)
+      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
+      '@blocklet/aigne-hub': 0.7.14(@mui/utils@7.3.10(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(encoding@0.1.13)(prop-types@15.8.1)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(sqlite3@5.1.7)(use-sync-external-store@1.5.0(react@19.1.0))(zod@3.25.76)
       '@blocklet/co-git': 0.7.12(react@19.1.0)
       '@blocklet/constant': 1.17.12
       '@blocklet/dataset-sdk': 0.7.12
       '@blocklet/js-sdk': 1.17.12
       '@blocklet/logger': 1.17.12
-      '@blocklet/pages-kit': 0.7.37(d813a2ba1ce3bb2448bec90892a9eb0d)
+      '@blocklet/pages-kit': 0.7.37(5bazy6w3jafvmi6tdraj73fjm4)
       '@blocklet/quickjs': 0.7.12
       '@blocklet/sdk': 1.17.12
-      '@blocklet/uploader': 0.3.19(9a93716c9d9c008ec8f414be03f32346)
+      '@blocklet/uploader': 0.3.19(sem6r5r2qxqby4bu7b5a4usv3u)
       '@emotion/css': 11.13.5
       '@emotion/react': 11.14.0(@types/react@19.1.8)(react@19.1.0)
       '@iconify-icons/tabler': 1.2.95
@@ -21848,7 +21851,7 @@ snapshots:
       '@microsoft/fetch-event-source': 2.0.1
       '@modelcontextprotocol/sdk': 1.29.0(zod@3.25.76)
       '@mui/icons-material': 7.2.0(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react@19.1.0)
-      '@mui/lab': 5.0.0-alpha.176(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@mui/lab': 7.0.0-beta.14(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@mui/material': 7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@types/express': 4.17.21
       '@types/file-saver': 2.0.7
@@ -21951,21 +21954,21 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@blocklet/ai-runtime@0.7.12(c9021ae320787b0c11213ab5351476ec)':
+  '@blocklet/ai-runtime@0.7.12(lujpnyvzpqgprdb4yhbwmm2v44)':
     dependencies:
       '@abtnode/client': 1.16.49-beta-20250819-084933-3bcbd851
-      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
-      '@blocklet/aigne-hub': 0.7.14(@mui/utils@7.3.10(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(encoding@0.1.13)(prop-types@15.8.1)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(sqlite3@5.1.7)(use-sync-external-store@1.5.0(react@19.1.0))(zod@3.25.76)
+      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
+      '@blocklet/aigne-hub': 0.7.14(@mui/utils@5.17.1(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(encoding@0.1.13)(prop-types@15.8.1)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(sqlite3@5.1.7)(use-sync-external-store@1.5.0(react@19.1.0))(zod@3.25.76)
       '@blocklet/co-git': 0.7.12(react@19.1.0)
       '@blocklet/constant': 1.17.12
       '@blocklet/dataset-sdk': 0.7.12
       '@blocklet/js-sdk': 1.17.12
       '@blocklet/logger': 1.17.12
-      '@blocklet/pages-kit': 0.7.37(d813a2ba1ce3bb2448bec90892a9eb0d)
+      '@blocklet/pages-kit': 0.7.37(5bazy6w3jafvmi6tdraj73fjm4)
       '@blocklet/quickjs': 0.7.12
       '@blocklet/sdk': 1.17.12
-      '@blocklet/uploader': 0.3.19(9a93716c9d9c008ec8f414be03f32346)
+      '@blocklet/uploader': 0.3.19(sem6r5r2qxqby4bu7b5a4usv3u)
       '@emotion/css': 11.13.5
       '@emotion/react': 11.14.0(@types/react@19.1.8)(react@19.1.0)
       '@iconify-icons/tabler': 1.2.95
@@ -21973,7 +21976,7 @@ snapshots:
       '@microsoft/fetch-event-source': 2.0.1
       '@modelcontextprotocol/sdk': 1.29.0(zod@3.25.76)
       '@mui/icons-material': 7.2.0(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react@19.1.0)
-      '@mui/lab': 7.0.0-beta.14(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@mui/lab': 5.0.0-alpha.176(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@mui/material': 7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@types/express': 4.17.21
       '@types/file-saver': 2.0.7
@@ -22079,7 +22082,7 @@ snapshots:
   '@blocklet/aigne-hub@0.7.14(@mui/utils@5.17.1(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(encoding@0.1.13)(prop-types@15.8.1)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(sqlite3@5.1.7)(use-sync-external-store@1.5.0(react@19.1.0))(zod@3.25.76)':
     dependencies:
       '@arcblock/did': 1.29.27
-      '@arcblock/ux': 3.5.3(a5670abfccf2dcf27a3225f49deba85a)
+      '@arcblock/ux': 3.5.3(jeg4xxyb4d2utg2vvrbqyyzhum)
       '@blocklet/error': 0.3.5
       '@blocklet/logger': 1.17.12
       '@blocklet/payment-js': 1.27.1
@@ -22146,7 +22149,7 @@ snapshots:
   '@blocklet/aigne-hub@0.7.14(@mui/utils@7.3.10(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(encoding@0.1.13)(prop-types@15.8.1)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(sqlite3@5.1.7)(use-sync-external-store@1.5.0(react@19.1.0))(zod@3.25.76)':
     dependencies:
       '@arcblock/did': 1.29.27
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@blocklet/error': 0.3.5
       '@blocklet/logger': 1.17.12
       '@blocklet/payment-js': 1.27.1
@@ -22210,19 +22213,19 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@blocklet/aigne-sdk@0.7.12(8dca89170e2304aad7da98893036f77f)':
+  '@blocklet/aigne-sdk@0.7.12(d7l7twqi6qeisey4z4exyemwei)':
     dependencies:
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
-      '@blocklet/ai-runtime': 0.7.12(c9021ae320787b0c11213ab5351476ec)
-      '@blocklet/aigne-hub': 0.7.14(@mui/utils@7.3.10(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(encoding@0.1.13)(prop-types@15.8.1)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(sqlite3@5.1.7)(use-sync-external-store@1.5.0(react@19.1.0))(zod@3.25.76)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
+      '@blocklet/ai-runtime': 0.7.12(lujpnyvzpqgprdb4yhbwmm2v44)
+      '@blocklet/aigne-hub': 0.7.14(@mui/utils@5.17.1(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(encoding@0.1.13)(prop-types@15.8.1)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(sqlite3@5.1.7)(use-sync-external-store@1.5.0(react@19.1.0))(zod@3.25.76)
       '@blocklet/js-sdk': 1.17.12
-      '@blocklet/pages-kit': 0.7.37(d813a2ba1ce3bb2448bec90892a9eb0d)
+      '@blocklet/pages-kit': 0.7.37(2qkrf46vvhovvlpfb35bi7lati)
       '@blocklet/sdk': 1.17.12
       '@emotion/css': 11.13.5
       '@emotion/react': 11.14.0(@types/react@19.1.8)(react@19.1.0)
       '@microsoft/fetch-event-source': 2.0.1
       '@mui/icons-material': 7.2.0(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react@19.1.0)
-      '@mui/lab': 7.0.0-beta.14(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@mui/lab': 5.0.0-alpha.176(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@mui/material': 7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       ahooks: 3.8.5(react@19.1.0)
       axios: 1.15.2
@@ -22290,19 +22293,19 @@ snapshots:
       - utf-8-validate
       - zod
 
-  '@blocklet/aigne-sdk@0.7.12(d1feae8ef482c71c7afb8dafd9cbf11e)':
+  '@blocklet/aigne-sdk@0.7.12(jblcz44fddgsdeniq2jsscnojy)':
     dependencies:
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
-      '@blocklet/ai-runtime': 0.7.12(3686904d7d2f54d3de2f4f92f7eb9b08)
-      '@blocklet/aigne-hub': 0.7.14(@mui/utils@5.17.1(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(encoding@0.1.13)(prop-types@15.8.1)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(sqlite3@5.1.7)(use-sync-external-store@1.5.0(react@19.1.0))(zod@3.25.76)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
+      '@blocklet/ai-runtime': 0.7.12(dxulxb3ztloltn7rd7zuhijosa)
+      '@blocklet/aigne-hub': 0.7.14(@mui/utils@7.3.10(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(encoding@0.1.13)(prop-types@15.8.1)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(sqlite3@5.1.7)(use-sync-external-store@1.5.0(react@19.1.0))(zod@3.25.76)
       '@blocklet/js-sdk': 1.17.12
-      '@blocklet/pages-kit': 0.7.37(0820374ce015f3405baf96a830e33d01)
+      '@blocklet/pages-kit': 0.7.37(5bazy6w3jafvmi6tdraj73fjm4)
       '@blocklet/sdk': 1.17.12
       '@emotion/css': 11.13.5
       '@emotion/react': 11.14.0(@types/react@19.1.8)(react@19.1.0)
       '@microsoft/fetch-event-source': 2.0.1
       '@mui/icons-material': 7.2.0(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react@19.1.0)
-      '@mui/lab': 5.0.0-alpha.176(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@mui/lab': 7.0.0-beta.14(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@mui/material': 7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       ahooks: 3.8.5(react@19.1.0)
       axios: 1.15.2
@@ -22539,11 +22542,11 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@blocklet/did-space-react@1.2.23(@arcblock/did-connect-react@3.5.3(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/sdk@1.17.12)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)':
+  '@blocklet/did-space-react@1.2.23(@arcblock/did-connect-react@3.5.3(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/sdk@1.17.12)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)':
     dependencies:
       '@arcblock/did': 1.29.27
-      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@blocklet/js-sdk': 1.17.12
       '@blocklet/sdk': 1.17.12
       '@did-space/constants': 1.2.23
@@ -22572,17 +22575,17 @@ snapshots:
       - react-dom
       - supports-color
 
-  '@blocklet/discuss-kit-ux@2.6.24(fd77f2c110242d4983a2670d481924cf)':
+  '@blocklet/discuss-kit-ux@2.6.24(h6dbdxwcsnuaygjwu5johpwx6i)':
     dependencies:
       '@arcblock/bridge': 3.5.3
-      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@arcblock/react-hooks': 3.5.3
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@arcblock/ws': 1.29.27
-      '@blocklet/editor': 2.6.24(900ac6b2e564dd2f0228f2bd489b0500)
+      '@blocklet/editor': 2.6.24(6mtlbdf6kl2at2ymomgczlwi6e)
       '@blocklet/js-sdk': 1.17.12
-      '@blocklet/labels': 2.6.24(fc9db5b43c48755827b181756b4b840e)
-      '@blocklet/uploader': 0.3.19(9a93716c9d9c008ec8f414be03f32346)
+      '@blocklet/labels': 2.6.24(iyukzsabxmxeu5wo4n3h5sgqbu)
+      '@blocklet/uploader': 0.3.19(sem6r5r2qxqby4bu7b5a4usv3u)
       '@emotion/css': 11.13.5
       '@emotion/react': 11.14.0(@types/react@19.1.8)(react@19.1.0)
       '@emotion/styled': 11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0)
@@ -22676,15 +22679,15 @@ snapshots:
       - vue
       - yjs
 
-  '@blocklet/discuss-kit@2.6.24(7ca532e225566ff2dd768ea9e0f72bfe)':
+  '@blocklet/discuss-kit@2.6.24(lqptn7phigylblest7xd2nw36y)':
     dependencies:
-      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@arcblock/ws': 1.29.27
-      '@blocklet/discuss-kit-ux': 2.6.24(fd77f2c110242d4983a2670d481924cf)
-      '@blocklet/editor': 2.6.24(900ac6b2e564dd2f0228f2bd489b0500)
+      '@blocklet/discuss-kit-ux': 2.6.24(h6dbdxwcsnuaygjwu5johpwx6i)
+      '@blocklet/editor': 2.6.24(6mtlbdf6kl2at2ymomgczlwi6e)
       '@blocklet/js-sdk': 1.17.12
-      '@blocklet/ui-react': 3.5.3(9a93716c9d9c008ec8f414be03f32346)
+      '@blocklet/ui-react': 3.5.3(sem6r5r2qxqby4bu7b5a4usv3u)
       '@dnd-kit/core': 6.1.0(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@dnd-kit/sortable': 8.0.0(@dnd-kit/core@6.1.0(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)
       '@dnd-kit/utilities': 3.2.2(react@19.1.0)
@@ -22767,15 +22770,15 @@ snapshots:
       - vue
       - yjs
 
-  '@blocklet/editor@2.6.24(900ac6b2e564dd2f0228f2bd489b0500)':
+  '@blocklet/editor@2.6.24(6mtlbdf6kl2at2ymomgczlwi6e)':
     dependencies:
-      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@blocklet/code-editor': 0.7.13(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)
-      '@blocklet/embed': 0.3.5(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@blocklet/embed': 0.3.5(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@blocklet/js-sdk': 1.17.12
-      '@blocklet/pages-kit': 0.7.37(d813a2ba1ce3bb2448bec90892a9eb0d)
-      '@blocklet/pages-kit-runtime': 0.7.37(0772457c748f69836ec4ed428fb56f7a)
+      '@blocklet/pages-kit': 0.7.37(5bazy6w3jafvmi6tdraj73fjm4)
+      '@blocklet/pages-kit-runtime': 0.7.37(moy2xfgdm7wkfz2nb23xtijvjy)
       '@blocklet/pdf': 2.6.24(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(encoding@0.1.13)(react-dom@19.1.0(react@19.1.0))
       '@emotion/css': 11.13.5
       '@emotion/react': 11.14.0(@types/react@19.1.8)(react@19.1.0)
@@ -22870,9 +22873,9 @@ snapshots:
       - vue
       - yjs
 
-  '@blocklet/embed@0.2.5(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)':
+  '@blocklet/embed@0.2.5(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)':
     dependencies:
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@iconify/react': 5.2.1(react@19.1.0)
       '@mui/lab': 5.0.0-alpha.173(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@mui/material': 7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
@@ -22893,9 +22896,9 @@ snapshots:
       - debug
       - react-dom
 
-  '@blocklet/embed@0.3.5(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)':
+  '@blocklet/embed@0.3.5(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)':
     dependencies:
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@iconify/react': 5.2.1(react@19.1.0)
       '@mui/lab': 7.0.1-beta.18(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@mui/material': 7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
@@ -22968,11 +22971,11 @@ snapshots:
       - debug
       - supports-color
 
-  '@blocklet/labels@2.6.24(fc9db5b43c48755827b181756b4b840e)':
+  '@blocklet/labels@2.6.24(iyukzsabxmxeu5wo4n3h5sgqbu)':
     dependencies:
-      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
-      '@blocklet/translation-input': 2.6.24(d8806966953d11b958cea3724320b046)
+      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
+      '@blocklet/translation-input': 2.6.24(c6nekzc67hcrzcqe3vh47dknbu)
       '@emotion/css': 11.13.5
       '@emotion/react': 11.14.0(@types/react@19.1.8)(react@19.1.0)
       '@emotion/styled': 11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0)
@@ -23063,11 +23066,11 @@ snapshots:
       - bluebird
       - supports-color
 
-  '@blocklet/pages-kit-block-studio@0.4.105(@blocklet/pages-kit@0.7.37(d813a2ba1ce3bb2448bec90892a9eb0d))(@blocklet/sdk@1.17.12)(@blocklet/ui-react@3.5.3(9a93716c9d9c008ec8f414be03f32346))(@blocklet/uploader-server@0.3.19(@tus/file-store@1.0.0(@tus/server@1.0.0))(@tus/server@1.0.0)(@uppy/companion@4.15.1)(axios@1.15.2))(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/node@17.0.45)(@types/react@19.1.8)(acorn@8.16.0)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(rollup@4.60.2)(sass@1.77.8)(terser@5.46.2)(vue@3.5.13(typescript@5.8.3))(zod-to-json-schema@3.25.2(zod@3.25.76))(zod-to-ts@1.2.0(typescript@5.8.3)(zod@3.25.76))(zod@3.25.76)':
+  '@blocklet/pages-kit-block-studio@0.4.105(@blocklet/pages-kit@0.7.37(5bazy6w3jafvmi6tdraj73fjm4))(@blocklet/sdk@1.17.12)(@blocklet/ui-react@3.5.3(sem6r5r2qxqby4bu7b5a4usv3u))(@blocklet/uploader-server@0.3.19(@tus/file-store@1.0.0(@tus/server@1.0.0))(@tus/server@1.0.0)(@uppy/companion@4.15.1)(axios@1.15.2))(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/node@17.0.45)(@types/react@19.1.8)(acorn@8.16.0)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(rollup@4.60.2)(sass@1.77.8)(terser@5.46.2)(vue@3.5.13(typescript@5.8.3))(zod-to-json-schema@3.25.2(zod@3.25.76))(zod-to-ts@1.2.0(typescript@5.8.3)(zod@3.25.76))(zod@3.25.76)':
     dependencies:
-      '@blocklet/pages-kit': 0.7.37(d813a2ba1ce3bb2448bec90892a9eb0d)
+      '@blocklet/pages-kit': 0.7.37(5bazy6w3jafvmi6tdraj73fjm4)
       '@blocklet/sdk': 1.17.12
-      '@blocklet/ui-react': 3.5.3(9a93716c9d9c008ec8f414be03f32346)
+      '@blocklet/ui-react': 3.5.3(sem6r5r2qxqby4bu7b5a4usv3u)
       '@blocklet/uploader-server': 0.3.19(@tus/file-store@1.0.0(@tus/server@1.0.0))(@tus/server@1.0.0)(@uppy/companion@4.15.1)(axios@1.15.2)
       '@mdx-js/react': 3.1.0(@types/react@19.1.8)(react@19.1.0)
       '@mui/material': 7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
@@ -23129,28 +23132,28 @@ snapshots:
       typescript: 5.5.4
       yaml: 2.8.1
 
-  '@blocklet/pages-kit-inner-components@0.4.105(4c7769fe046b7382072d04132ff051c1)':
+  '@blocklet/pages-kit-inner-components@0.4.105(343xnuw4tlrn62x2iyp5c5yrgy)':
     dependencies:
       '@arcblock/did-auth': 1.21.1
       '@arcblock/did-auth-storage-nedb': 1.7.1
-      '@arcblock/did-connect': 2.13.70(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@arcblock/did-connect': 2.13.70(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@arcblock/react-hooks': 3.5.3
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@blocklet/ai-kit': 0.1.79(@mui/utils@5.17.1(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(encoding@0.1.13)(prop-types@15.8.1)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(sqlite3@5.1.7)(use-sync-external-store@1.5.0(react@19.1.0))(zod@3.25.76)
-      '@blocklet/ai-runtime': 0.4.256(444d81f67678905dadde6792025df8a4)
+      '@blocklet/ai-runtime': 0.4.256(iltfxzc435itnj5dcfzdkgnmp4)
       '@blocklet/code-editor': 0.4.276(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)
       '@blocklet/crawler': 2.2.22
-      '@blocklet/embed': 0.2.5(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@blocklet/embed': 0.2.5(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@blocklet/js-sdk': 1.17.12
       '@blocklet/logger': 1.17.12
-      '@blocklet/pages-kit': 0.7.37(0820374ce015f3405baf96a830e33d01)
-      '@blocklet/pages-kit-block-studio': 0.4.105(@blocklet/pages-kit@0.7.37(d813a2ba1ce3bb2448bec90892a9eb0d))(@blocklet/sdk@1.17.12)(@blocklet/ui-react@3.5.3(9a93716c9d9c008ec8f414be03f32346))(@blocklet/uploader-server@0.3.19(@tus/file-store@1.0.0(@tus/server@1.0.0))(@tus/server@1.0.0)(@uppy/companion@4.15.1)(axios@1.15.2))(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/node@17.0.45)(@types/react@19.1.8)(acorn@8.16.0)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(rollup@4.60.2)(sass@1.77.8)(terser@5.46.2)(vue@3.5.13(typescript@5.8.3))(zod-to-json-schema@3.25.2(zod@3.25.76))(zod-to-ts@1.2.0(typescript@5.8.3)(zod@3.25.76))(zod@3.25.76)
+      '@blocklet/pages-kit': 0.7.37(2qkrf46vvhovvlpfb35bi7lati)
+      '@blocklet/pages-kit-block-studio': 0.4.105(@blocklet/pages-kit@0.7.37(5bazy6w3jafvmi6tdraj73fjm4))(@blocklet/sdk@1.17.12)(@blocklet/ui-react@3.5.3(sem6r5r2qxqby4bu7b5a4usv3u))(@blocklet/uploader-server@0.3.19(@tus/file-store@1.0.0(@tus/server@1.0.0))(@tus/server@1.0.0)(@uppy/companion@4.15.1)(axios@1.15.2))(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/node@17.0.45)(@types/react@19.1.8)(acorn@8.16.0)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(rollup@4.60.2)(sass@1.77.8)(terser@5.46.2)(vue@3.5.13(typescript@5.8.3))(zod-to-json-schema@3.25.2(zod@3.25.76))(zod-to-ts@1.2.0(typescript@5.8.3)(zod@3.25.76))(zod@3.25.76)
       '@blocklet/quickjs': 0.4.256
       '@blocklet/sdk': 1.17.12
-      '@blocklet/studio-ui': 0.4.256(ccaaa7b3da122a594059794ed74ae5e5)
+      '@blocklet/studio-ui': 0.4.256(ruidwijayawhuzb2tjdjjao3ke)
       '@blocklet/tracker': 1.17.12
-      '@blocklet/ui-react': 3.5.3(9a93716c9d9c008ec8f414be03f32346)
-      '@blocklet/uploader': 0.3.19(9a93716c9d9c008ec8f414be03f32346)
+      '@blocklet/ui-react': 3.5.3(sem6r5r2qxqby4bu7b5a4usv3u)
+      '@blocklet/uploader': 0.3.19(sem6r5r2qxqby4bu7b5a4usv3u)
       '@blocklet/uploader-server': 0.3.19(@tus/file-store@1.0.0(@tus/server@1.0.0))(@tus/server@1.0.0)(@uppy/companion@4.15.1)(axios@1.15.2)
       '@emotion/cache': 11.14.0
       '@emotion/css': 11.13.5
@@ -23346,12 +23349,12 @@ snapshots:
       - zod-to-json-schema
       - zod-to-ts
 
-  '@blocklet/pages-kit-runtime@0.7.37(0772457c748f69836ec4ed428fb56f7a)':
+  '@blocklet/pages-kit-runtime@0.7.37(moy2xfgdm7wkfz2nb23xtijvjy)':
     dependencies:
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@blocklet/js-sdk': 1.17.12
-      '@blocklet/pages-kit-inner-components': 0.4.105(4c7769fe046b7382072d04132ff051c1)
-      '@blocklet/ui-react': 3.5.3(9a93716c9d9c008ec8f414be03f32346)
+      '@blocklet/pages-kit-inner-components': 0.4.105(343xnuw4tlrn62x2iyp5c5yrgy)
+      '@blocklet/ui-react': 3.5.3(sem6r5r2qxqby4bu7b5a4usv3u)
       '@mdx-js/react': 3.1.0(@types/react@19.1.8)(react@19.1.0)
       '@mui/icons-material': 7.2.0(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react@19.1.0)
       '@mui/material': 7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
@@ -23384,16 +23387,16 @@ snapshots:
       - vite
       - vue
 
-  '@blocklet/pages-kit@0.7.37(0820374ce015f3405baf96a830e33d01)':
+  '@blocklet/pages-kit@0.7.37(2qkrf46vvhovvlpfb35bi7lati)':
     dependencies:
-      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@blocklet/aigne-hub': 0.7.14(@mui/utils@5.17.1(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(encoding@0.1.13)(prop-types@15.8.1)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(sqlite3@5.1.7)(use-sync-external-store@1.5.0(react@19.1.0))(zod@3.25.76)
-      '@blocklet/aigne-sdk': 0.7.12(d1feae8ef482c71c7afb8dafd9cbf11e)
+      '@blocklet/aigne-sdk': 0.7.12(d7l7twqi6qeisey4z4exyemwei)
       '@blocklet/js-sdk': 1.17.12
       '@blocklet/pages-kit-core': 0.7.37(axios@1.15.2)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(yaml@2.8.1)
       '@blocklet/sdk': 1.17.12
-      '@blocklet/uploader': 0.3.19(9a93716c9d9c008ec8f414be03f32346)
+      '@blocklet/uploader': 0.3.19(sem6r5r2qxqby4bu7b5a4usv3u)
       '@blocklet/xss': 0.15.4
       '@emotion/cache': 11.14.0
       '@emotion/css': 11.13.5
@@ -23502,16 +23505,16 @@ snapshots:
       - use-sync-external-store
       - utf-8-validate
 
-  '@blocklet/pages-kit@0.7.37(d813a2ba1ce3bb2448bec90892a9eb0d)':
+  '@blocklet/pages-kit@0.7.37(5bazy6w3jafvmi6tdraj73fjm4)':
     dependencies:
-      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@blocklet/aigne-hub': 0.7.14(@mui/utils@7.3.10(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(encoding@0.1.13)(prop-types@15.8.1)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(sqlite3@5.1.7)(use-sync-external-store@1.5.0(react@19.1.0))(zod@3.25.76)
-      '@blocklet/aigne-sdk': 0.7.12(8dca89170e2304aad7da98893036f77f)
+      '@blocklet/aigne-sdk': 0.7.12(jblcz44fddgsdeniq2jsscnojy)
       '@blocklet/js-sdk': 1.17.12
       '@blocklet/pages-kit-core': 0.7.37(axios@1.15.2)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(yaml@2.8.1)
       '@blocklet/sdk': 1.17.12
-      '@blocklet/uploader': 0.3.19(9a93716c9d9c008ec8f414be03f32346)
+      '@blocklet/uploader': 0.3.19(sem6r5r2qxqby4bu7b5a4usv3u)
       '@blocklet/xss': 0.15.4
       '@emotion/cache': 11.14.0
       '@emotion/css': 11.13.5
@@ -23653,13 +23656,13 @@ snapshots:
   '@blocklet/payment-react@1.27.1(@blocklet/js-sdk@1.17.12)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/utils@7.3.10(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(immer@10.1.3)(prop-types@15.8.1)(react-dom@19.1.0(react@19.1.0))(react-router-dom@6.30.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(terser@5.46.2)(use-sync-external-store@1.5.0(react@19.1.0))(vite@7.3.2(@types/node@17.0.45)(jiti@2.5.1)(sass@1.77.8)(terser@5.46.2)(tsx@4.19.3)(yaml@2.8.1))':
     dependencies:
       '@arcblock/bridge': 3.5.3
-      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@arcblock/react-hooks': 3.5.3
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@arcblock/ws': 1.29.27
       '@blocklet/payment-react-headless': 1.27.1(react@19.1.0)
       '@blocklet/theme': 3.5.3
-      '@blocklet/ui-react': 3.5.3(9a93716c9d9c008ec8f414be03f32346)
+      '@blocklet/ui-react': 3.5.3(sem6r5r2qxqby4bu7b5a4usv3u)
       '@mui/icons-material': 7.2.0(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react@19.1.0)
       '@mui/lab': 7.0.0-beta.14(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@mui/material': 7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
@@ -23792,7 +23795,7 @@ snapshots:
     dependencies:
       '@abtnode/constant': 1.17.12
       '@abtnode/db-cache': 1.17.12
-      '@abtnode/util': 1.17.12(patch_hash=55f196852f5bbd6d565fa9a18893a84c0258ed3c7e036da27ae99bdf040b34c7)
+      '@abtnode/util': 1.17.12(patch_hash=n5bmzbfx3ghuwdig66peql5wqe)
       '@arcblock/did': 1.29.27
       '@arcblock/did-connect-js': 1.29.27
       '@arcblock/did-ext': 1.29.27
@@ -23858,11 +23861,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@blocklet/studio-ui@0.4.256(ccaaa7b3da122a594059794ed74ae5e5)':
+  '@blocklet/studio-ui@0.4.256(ruidwijayawhuzb2tjdjjao3ke)':
     dependencies:
-      '@arcblock/did-connect': 2.13.70(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
-      '@blocklet/ui-react': 3.5.3(9a93716c9d9c008ec8f414be03f32346)
+      '@arcblock/did-connect': 2.13.70(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
+      '@blocklet/ui-react': 3.5.3(sem6r5r2qxqby4bu7b5a4usv3u)
       '@emotion/css': 11.13.5
       '@emotion/react': 11.14.0(@types/react@19.1.8)(react@19.1.0)
       '@mui/icons-material': 7.2.0(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react@19.1.0)
@@ -23881,29 +23884,29 @@ snapshots:
 
   '@blocklet/tracker@1.17.12': {}
 
-  '@blocklet/translation-input@2.6.24(d8806966953d11b958cea3724320b046)':
+  '@blocklet/translation-input@2.6.24(c6nekzc67hcrzcqe3vh47dknbu)':
     dependencies:
-      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@mui/icons-material': 7.2.0(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react@19.1.0)
       '@mui/material': 7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       react: 19.1.0
       react-dom: 19.1.0(react@19.1.0)
 
-  '@blocklet/ui-react@3.5.3(9a93716c9d9c008ec8f414be03f32346)':
+  '@blocklet/ui-react@3.5.3(sem6r5r2qxqby4bu7b5a4usv3u)':
     dependencies:
       '@abtnode/constant': 1.17.12
-      '@abtnode/util': 1.17.12(patch_hash=55f196852f5bbd6d565fa9a18893a84c0258ed3c7e036da27ae99bdf040b34c7)
+      '@abtnode/util': 1.17.12(patch_hash=n5bmzbfx3ghuwdig66peql5wqe)
       '@arcblock/bridge': 3.5.3
-      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@arcblock/did-connect-react': 3.5.3(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@arcblock/icons': 3.5.3(react@19.1.0)
       '@arcblock/react-hooks': 3.5.3
-      '@arcblock/ux': 3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34)
+      '@arcblock/ux': 3.5.3(msy3qejbkq2ryvdd2ard4vfss4)
       '@arcblock/ws': 1.29.27
-      '@blocklet/did-space-react': 1.2.23(@arcblock/did-connect-react@3.5.3(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@arcblock/ux@3.5.3(b67c8fc7f40bde83ce4564f92cf4bf34))(@blocklet/js-sdk@1.17.12)(@blocklet/sdk@1.17.12)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+      '@blocklet/did-space-react': 1.2.23(@arcblock/did-connect-react@3.5.3(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/theme@3.5.3)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@arcblock/ux@3.5.3(msy3qejbkq2ryvdd2ard4vfss4))(@blocklet/js-sdk@1.17.12)(@blocklet/sdk@1.17.12)(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@blocklet/js-sdk': 1.17.12
       '@blocklet/sdk': 1.17.12
-      '@blocklet/uploader': 0.3.19(9a93716c9d9c008ec8f414be03f32346)
+      '@blocklet/uploader': 0.3.19(sem6r5r2qxqby4bu7b5a4usv3u)
       '@emotion/react': 11.14.0(@types/react@19.1.8)(react@19.1.0)
       '@emotion/styled': 11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0)
       '@iconify-icons/logos': 1.2.36
@@ -23989,9 +23992,9 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@blocklet/uploader@0.3.19(9a93716c9d9c008ec8f414be03f32346)':
+  '@blocklet/uploader@0.3.19(sem6r5r2qxqby4bu7b5a4usv3u)':
     dependencies:
-      '@blocklet/ui-react': 3.5.3(9a93716c9d9c008ec8f414be03f32346)
+      '@blocklet/ui-react': 3.5.3(sem6r5r2qxqby4bu7b5a4usv3u)
       '@lottiefiles/react-lottie-player': 3.5.4(react@19.1.0)
       '@mui/icons-material': 7.2.0(@mui/material@7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(@types/react@19.1.8)(react@19.1.0)
       '@mui/material': 7.3.10(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react@19.1.0))(@types/react@19.1.8)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)

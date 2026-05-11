@@ -14,7 +14,7 @@ vi.mock('@iconify-icons/tabler/coffee', () => ({
   default: {},
 }));
 
-import { getLaunchAddress, getUrlPrefix, getBlockletJsonUrl } from '../../src/libs/util';
+import { getLaunchAddress, getUrlPrefix, getBlockletJsonUrl, normalizeLaunchMetaUrl } from '../../src/libs/util';
 
 describe('getUrlPrefix', () => {
   afterEach(() => {
@@ -134,6 +134,42 @@ describe('getLaunchAddress', () => {
     const url = new URL(result);
 
     expect(url.origin).toBe('https://local-launcher.example.com');
+  });
+
+  test('should rewrite did.abtnet.io meta URLs to the current store origin', () => {
+    window.blocklet.appUrl = 'https://store-did.did.abtnet.io';
+
+    const result = getLaunchAddress(DID, { search: '' }, LOCALE, '1.2.3');
+    const url = new URL(result);
+    const metaUrl = new URL(url.searchParams.get('blocklet_meta_url'));
+
+    expect(metaUrl.origin).toBe(window.location.origin);
+    expect(metaUrl.pathname).toBe(`/api/blocklets/${DID}/1.2.3/blocklet.json`);
+  });
+
+  test('should use launchMetadataBaseUrl when provided', () => {
+    window.blocklet.preferences.launchMetadataBaseUrl = 'https://metadata.example.com/store';
+    window.blocklet.appUrl = 'https://store-did.did.abtnet.io';
+
+    const result = getLaunchAddress(DID, { search: '' }, LOCALE);
+    const url = new URL(result);
+    const metaUrl = new URL(url.searchParams.get('blocklet_meta_url'));
+
+    expect(metaUrl.origin).toBe('https://metadata.example.com');
+    expect(metaUrl.pathname).toBe(`/api/blocklets/${DID}/blocklet.json`);
+  });
+});
+
+describe('normalizeLaunchMetaUrl', () => {
+  afterEach(() => {
+    delete window.blocklet;
+  });
+
+  test('should leave non-DID URLs unchanged when no override is configured', () => {
+    window.blocklet = { preferences: {} };
+    const metaUrl = 'https://store.example.com/api/blocklets/app/1.0.0/blocklet.json';
+
+    expect(normalizeLaunchMetaUrl(metaUrl)).toBe(metaUrl);
   });
 });
 

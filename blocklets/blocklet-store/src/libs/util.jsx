@@ -42,6 +42,34 @@ export const getBlockletJsonUrl = (did, version = '') => {
   return joinURL(window.location.origin, prefix, 'api', 'blocklets', did, version, 'blocklet.json');
 };
 
+export const normalizeLaunchMetaUrl = (metaUrl) => {
+  const configuredBaseUrl = window.blocklet?.preferences?.launchMetadataBaseUrl;
+
+  try {
+    const url = new URL(metaUrl);
+    const replacementOrigin = configuredBaseUrl || window.location.origin;
+
+    if (!replacementOrigin || url.origin === replacementOrigin) {
+      return url.href;
+    }
+
+    const replacementUrl = new URL(replacementOrigin);
+    const shouldUseReplacement =
+      Boolean(configuredBaseUrl) ||
+      (url.hostname.endsWith('.did.abtnet.io') && !replacementUrl.hostname.endsWith('.did.abtnet.io'));
+
+    if (shouldUseReplacement) {
+      url.protocol = replacementUrl.protocol;
+      url.host = replacementUrl.host;
+      return url.href;
+    }
+  } catch (error) {
+    return metaUrl;
+  }
+
+  return metaUrl;
+};
+
 export const checkCanLaunch = (meta) => meta.group || meta.engine?.interpreter === 'blocklet';
 
 export const isOfficial = (did) => window.blocklet?.preferences?.officialAccounts?.some?.((owner) => owner.did === did);
@@ -169,7 +197,9 @@ export function getLaunchAddress(did, location, locale, version = '') {
     return '';
   }
   const { prefix } = getUrlPrefix();
-  const metaUrl = joinURL(BLOCKLET_APP_URL, prefix, '/api/blocklets', did, version, '/blocklet.json');
+  const metaUrl = normalizeLaunchMetaUrl(
+    joinURL(BLOCKLET_APP_URL, prefix, '/api/blocklets', did, version, '/blocklet.json')
+  );
   let url = null;
 
   if (serverUrl) {

@@ -74,7 +74,11 @@ function BlockletListPage() {
   return (
     <PageLayout>
       <Helmet title={t('common.storeTitle')} />
-      <Box sx={{ aside: { height: 'calc(100vh - 100px)' } }}>
+      <Box
+        sx={{
+          minHeight: '100%',
+          aside: { height: 'calc(100vh - 100px)' },
+        }}>
         <BlockletList
           filters={queryParams}
           menus={menus}
@@ -82,7 +86,7 @@ function BlockletListPage() {
           onSearchSelect={onSearchSelect}
           onFilterChange={onFilterChange}
           blockletRender={blockletRender}
-          layout={{ showExplore: true, showSearch: false }}
+          layout={{ showExplore: true, showSearch: false, showCategory: false }}
           type="page"
           locale={locale}
           wrapChildren={wrapChildren}

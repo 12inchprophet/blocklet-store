@@ -571,20 +571,11 @@ const topNQuery = async (count, { sort = 'stats.downloads', sortDirection = 'des
 router.get('/explore', async (req, res) => {
   let list = [];
   try {
-    const top4Query = (sort) => topNQuery(4, { sort });
-    const [trending, recentlyUpdated] = await Promise.all([top4Query(), top4Query('lastPublishedAt')]);
+    const featured = await topNQuery(12, { sort: 'lastPublishedAt' });
     list = [
       {
-        type: 'trending',
-        blocklets: trending,
-      },
-      {
-        type: 'topRated',
-        blocklets: [],
-      },
-      {
-        type: 'recentlyUpdated',
-        blocklets: recentlyUpdated,
+        type: 'featuredApps',
+        blocklets: featured,
       },
     ];
   } catch (error) {

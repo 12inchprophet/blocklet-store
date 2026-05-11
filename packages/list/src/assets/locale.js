@@ -18,6 +18,7 @@ const en = {
   },
   explore: {
     title: 'Explore',
+    featuredApps: 'Featured Apps',
     trending: 'Trending',
     topRated: 'Top Rated',
     recentlyUpdated: 'Recently Updated',
@@ -73,6 +74,7 @@ const zh = {
   },
   explore: {
     title: '探索',
+    featuredApps: '精选应用',
     trending: '趋势',
     topRated: '评分最高',
     recentlyUpdated: '最近更新',

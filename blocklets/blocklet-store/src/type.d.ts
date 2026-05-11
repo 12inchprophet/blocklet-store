@@ -9,6 +9,9 @@ interface Window {
     version: string;
     preferences: {
       passportStakeCurrency: string;
+      launchTrialDays?: number | string;
+      launchMonthlyPrice?: string;
+      launchTrialButtonLabel?: string;
     };
   };
 }

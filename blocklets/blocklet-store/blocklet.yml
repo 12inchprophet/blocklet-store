@@ -1,5 +1,5 @@
 name: blocklet-registry-service
-description: Decentralized store for blocklets
+description: Decentralized store for apps
 keywords:
   - blocklet
   - registry
@@ -10,9 +10,9 @@ author:
 repository:
   type: git
   url: git+https://github.com/blocklet/blocklet-store.git
-version: 0.18.19
+version: 0.18.21
 license: Apache-2.0
-title: Blocklet Store
+title: 12 Inch App Store
 files:
   - public
   - api/hooks/*.js
@@ -132,7 +132,7 @@ navigation:
     items:
       - id: developer__my_blocklets
         title:
-          en: My Blocklets
+          en: My Apps
           zh: 我的应用
         icon: icon-park-outline:all-application
         link: /developer/blocklets
@@ -155,7 +155,7 @@ navigation:
     items:
       - id: admin__blocklets
         title:
-          en: Blocklets
+          en: Apps
           zh: 应用管理
         icon: icon-park-outline:all-application
         link: /console/blocklets
@@ -167,7 +167,7 @@ navigation:
         link: /console/categories
   - id: manage__developer
     title:
-      en: My Blocklets
+      en: My Apps
       zh: 我的应用
     icon: ion:settings-outline
     link: /developer/blocklets?from=sm
@@ -177,7 +177,7 @@ navigation:
       - developer
   - id: manage__admin
     title:
-      en: Blocklets
+      en: Apps
       zh: 管理应用
     icon: ion:settings-outline
     link: /console/blocklets?from=sm

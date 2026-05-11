@@ -3,13 +3,21 @@ import Grid from '@mui/material/Grid';
 import Typography from '@mui/material/Typography';
 import { useListContext } from '../../contexts/list';
 
-export default function BlockletsSection({ title, blocklets }: { title: string; blocklets: IBlockletMeta[] }) {
+export default function BlockletsSection({
+  type,
+  title,
+  blocklets,
+}: {
+  type: string;
+  title: string;
+  blocklets: IBlockletMeta[];
+}) {
   const { blockletRender, serverVersion } = useListContext();
 
   return (
     <Box
       sx={{
-        mt: 3,
+        mt: 4,
       }}>
       <Typography component="h3" variant="h3" sx={{ mb: 2 }}>
         {title}

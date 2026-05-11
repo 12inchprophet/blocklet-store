@@ -1,12 +1,11 @@
-import StoreLogo from '@arcblock/icons/lib/StoreLogo';
 import { ErrorFallback } from '@arcblock/ux/lib/ErrorBoundary';
 import { useLocaleContext } from '@arcblock/ux/lib/Locale/context';
 import { Autocomplete, useSearch } from '@blocklet/list';
-import Footer from '@blocklet/ui-react/lib/Footer';
 import Header from '@blocklet/ui-react/lib/Header';
 import Box from '@mui/material/Box';
 import Container from '@mui/material/Container';
 import CircularProgress from '@mui/material/CircularProgress';
+import Typography from '@mui/material/Typography';
 import { ThemeProvider, useTheme } from '@mui/material';
 import { ErrorBoundary } from 'react-error-boundary';
 import { useLocation, useNavigate } from 'react-router-dom';
@@ -88,7 +87,6 @@ export default function Layout({
           flex: 1,
           display: 'flex',
           flexDirection: 'column',
-          mb: 3,
           '.blockletInfo .MuiListItemText-primary': { fontWeight: 'fontWeightBold' },
         }}>
         {loading && (
@@ -126,8 +124,20 @@ export default function Layout({
           </Box>
         )}
       </Container>
-      {/* @ts-ignore $FixMe */}
-      <Footer theme={theme} meta={{ appLogo: <StoreLogo style={{ width: 'auto', height: 44 }} /> }} />
+      <Box
+        component="footer"
+        sx={{
+          py: 2,
+          textAlign: 'center',
+          color: 'text.secondary',
+          fontSize: 13,
+          borderTop: '1px solid',
+          borderColor: 'divider',
+        }}>
+        <Typography variant="body2" color="inherit">
+          12 Inch Apps Store
+        </Typography>
+      </Box>
     </Box>
   );
 }

@@ -4,6 +4,8 @@ import { Link } from 'react-router-dom';
 import { joinURL } from 'ufo';
 import { Icon } from '@iconify/react';
 import BrandDocker from '@iconify-icons/tabler/brand-docker';
+import Box from '@mui/material/Box';
+import Button from '@mui/material/Button';
 import OfficialTooltip from '../../components/official-tootip';
 import { displayAttributes } from '../../libs/util';
 import { getBlockletLogoAndPrefix } from '../../libs/utils';
@@ -13,6 +15,15 @@ import I18n from '../../components/i18n';
 // eslint-disable-next-line import/prefer-default-export
 export function blockletRender({ blocklet: meta, autocompleteSetters }: { blocklet: any; autocompleteSetters: any }) {
   const { logoUrl, prefix } = getBlockletLogoAndPrefix(meta);
+  const isDeBOS = meta.did === 'z8iZzXUyiJYiDZP3nhMVMN3eeXnZZ6dokUk2B';
+  const description = isDeBOS
+    ? '14-day free trial. Run jobs, invoices, customers, and priorities from one workspace.'
+    : meta.description || '';
+  const title = displayAttributes({
+    blocklet: meta,
+    attribute: 'title',
+    value: `${meta.title || meta.name || ''}`,
+  });
 
   const onClickLink = (e: React.MouseEvent<HTMLAnchorElement>) => {
     if (!e.currentTarget.contains(e.target as Node)) {
@@ -43,12 +54,8 @@ export function blockletRender({ blocklet: meta, autocompleteSetters }: { blockl
           },
           '.ms-highlight': { color: 'secondary.main' },
         }}
-        title={displayAttributes({
-          blocklet: meta,
-          attribute: 'title',
-          value: `${meta.title || meta.name || ''}`,
-        })}
-        description={displayAttributes({ blocklet: meta, attribute: 'description', value: meta.description || '' })}
+        title={title}
+        description={displayAttributes({ blocklet: meta, attribute: 'description', value: description })}
         icons={
           meta.docker?.image
             ? [
@@ -67,7 +74,26 @@ export function blockletRender({ blocklet: meta, autocompleteSetters }: { blockl
         download={meta.stats.downloads}
         // TODO: 需要更新 Blocklet 的类型，之前有默认值，导致这里有问题
         onButtonClick={null as any}
-        button={<LaunchButton blocklet={meta} autocompleteSetters={autocompleteSetters} />}
+        button={
+          isDeBOS ? (
+            <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, flexWrap: 'wrap' }}>
+              <Button variant="outlined" size="small" sx={{ minWidth: 82, whiteSpace: 'nowrap' }}>
+                Details
+              </Button>
+              <LaunchButton
+                blocklet={meta}
+                autocompleteSetters={autocompleteSetters}
+                buttonLabel="Launch"
+                fullWidth={false}
+                variant="contained"
+                size="small"
+                sx={{ minWidth: 82, whiteSpace: 'nowrap' }}
+              />
+            </Box>
+          ) : (
+            <LaunchButton blocklet={meta} autocompleteSetters={autocompleteSetters} />
+          )
+        }
       />
     </Link>
   );
