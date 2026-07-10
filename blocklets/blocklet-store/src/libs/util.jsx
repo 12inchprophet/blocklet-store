@@ -6,6 +6,8 @@ import Coffee from '@iconify-icons/tabler/coffee';
 
 export { getWebWalletUrl } from '@arcblock/did-connect-react/lib/utils';
 
+export const DEBOS_BLOCKLET_DID = 'z8iZzXUyiJYiDZP3nhMVMN3eeXnZZ6dokUk2B';
+
 /**
  *
  * @param {string} asset 文件路径
@@ -212,8 +214,12 @@ export function getLaunchAddress(did, location, locale, version = '') {
     url = new URL(LAUNCH_URL);
   }
 
+  // Keep DeBOS on the same standard Blocklet Server launcher path as other blocklets.
+  // The launcher owns login + install; the Store should not pre-auth the user or route
+  // through its own custom-domain/setup page before the launcher opens.
   url.searchParams.set('blocklet_meta_url', metaUrl);
   url.searchParams.set('locale', locale);
+
   return url.href;
 }
 

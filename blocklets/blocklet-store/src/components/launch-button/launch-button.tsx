@@ -70,6 +70,10 @@ export default function LaunchButton({
     }, 1500);
   };
 
+  const openLaunchAddress = () => {
+    window.open(getLaunchAddress(meta.did, location, locale, version), '_blank');
+  };
+
   const handleClickLaunch = (e) => {
     e.preventDefault();
     e.stopPropagation();
@@ -88,14 +92,14 @@ export default function LaunchButton({
       if (shouldShowTrialModal) {
         onOpenTrialDialog();
       } else {
-        window.open(getLaunchAddress(meta.did, location, locale, version), '_blank');
+        openLaunchAddress();
       }
     }
   };
 
   const onConfirmLaunch = () => {
     onCloseTrialDialog();
-    window.open(getLaunchAddress(meta.did, location, locale, version), '_blank');
+    openLaunchAddress();
   };
 
   const copyContent = copied ? (

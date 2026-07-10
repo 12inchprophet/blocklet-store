@@ -15,6 +15,7 @@ const { cdn } = require('@blocklet/sdk/lib/middlewares/cdn');
 
 const cookieParser = require('cookie-parser');
 const routes = require('../routes');
+const launcherDomainRoutes = require('../routes/launcher-domain');
 const { dataDir } = require('../libs/env');
 const { ASSETS_PATH_PREFIX, DRAFT_ASSETS_PATH_PREFIX } = require('../libs/constant');
 const authRoutes = require('../routes/auth');
@@ -87,6 +88,7 @@ app.use(DRAFT_ASSETS_PATH_PREFIX, express.static(path.join(dataDir, 'draft-asset
 const router = express.Router();
 authRoutes.init(router);
 app.use(router);
+app.use(launcherDomainRoutes);
 app.use('/api', routes);
 
 setupMcpRoutes(app);

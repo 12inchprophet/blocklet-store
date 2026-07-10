@@ -13,7 +13,7 @@
   "bugs": {
     "email": "blocklet@arcblock.io"
   },
-  "version": "0.18.21",
+  "version": "0.18.27",
   "dependencies": {
     "@abtnode/cron": "^1.17.12",
     "@aigne/aigne-hub": "^0.10.16",
@@ -42,6 +42,7 @@
     "@blocklet/payment-react": "^1.27.1",
     "@blocklet/resolver": "^1.17.12",
     "@blocklet/sdk": "^1.17.12",
+    "@blocklet/server-js": "^1.17.12",
     "@blocklet/search-kit-js": "^0.5.27",
     "@blocklet/tracker": "^1.17.12",
     "@blocklet/ui-react": "^3.5.3",

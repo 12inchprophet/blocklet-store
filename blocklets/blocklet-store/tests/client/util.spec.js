@@ -53,13 +53,16 @@ describe('getUrlPrefix', () => {
 describe('getLaunchAddress', () => {
   const LAUNCHER_URL = 'https://launcher.example.com/launch-blocklet/agreement';
   const APP_URL = 'https://store.example.com';
+  const CHAIN_HOST = 'https://main.abtnetwork.io/api/';
   const DID = 'z8iZrkWYbi3JU3AP9NHJQbBUdrgiRGX2T68bmQ7V7';
+  const DEBOS_DID = 'z8iZzXUyiJYiDZP3nhMVMN3eeXnZZ6dokUk2B';
   const LOCALE = 'en';
 
   beforeEach(() => {
     window.blocklet = {
       appUrl: APP_URL,
       prefix: '/',
+      CHAIN_HOST,
       preferences: {
         launcherUrl: LAUNCHER_URL,
       },
@@ -157,6 +160,19 @@ describe('getLaunchAddress', () => {
 
     expect(metaUrl.origin).toBe('https://metadata.example.com');
     expect(metaUrl.pathname).toBe(`/api/blocklets/${DID}/blocklet.json`);
+  });
+
+  test('should use the standard launcher URL for DeBOS launches', () => {
+    const result = getLaunchAddress(DEBOS_DID, { search: '' }, LOCALE);
+    const url = new URL(result);
+
+    expect(url.origin).toBe('https://launcher.example.com');
+    expect(url.pathname).toBe('/launch-blocklet/agreement');
+    expect(url.searchParams.get('blocklet_meta_url')).toBe(`${APP_URL}/api/blocklets/${DEBOS_DID}/blocklet.json`);
+    expect(url.searchParams.get('locale')).toBe(LOCALE);
+    expect(url.searchParams.get('install_url')).toBeNull();
+    expect(url.searchParams.get('launcherUrl')).toBeNull();
+    expect(url.searchParams.get('launcherSessionId')).toBeNull();
   });
 });
 

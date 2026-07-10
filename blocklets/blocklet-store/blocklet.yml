@@ -10,7 +10,7 @@ author:
 repository:
   type: git
   url: git+https://github.com/blocklet/blocklet-store.git
-version: 0.18.21
+version: 0.18.27
 license: Apache-2.0
 title: 12 Inch App Store
 files:
@@ -73,6 +73,48 @@ environments:
     default: https://main.abtnetwork.io/api/
     secure: false
     shared: true
+  - name: DEBOS_LAUNCH_DOMAIN_ENABLED
+    description: Deprecated; keep false. Users add yourdebos.com custom URLs in the launched instance's Blocklet dashboard.
+    required: false
+    default: 'false'
+    secure: false
+    shared: false
+  - name: DEBOS_LAUNCH_DOMAIN_BASE
+    description: Base domain for included customer URLs, for example yourdebos.com
+    required: false
+    default: yourdebos.com
+    secure: false
+    shared: false
+  - name: DEBOS_LAUNCH_DOMAIN_GQL_ENDPOINT
+    description: Optional Blocklet Server admin GraphQL endpoint used by DeBOS launch/install recovery
+    required: false
+    default: ''
+    secure: false
+    shared: false
+  - name: DEBOS_LAUNCH_DOMAIN_ACCESS_KEY_ID
+    description: Optional Blocklet Server admin access key ID used by DeBOS launch/install recovery
+    required: false
+    default: ''
+    secure: false
+    shared: false
+  - name: DEBOS_LAUNCH_DOMAIN_ACCESS_KEY_SECRET
+    description: Optional Blocklet Server admin access key secret used by DeBOS launch/install recovery
+    required: false
+    default: ''
+    secure: true
+    shared: false
+  - name: DEBOS_LAUNCH_DOMAIN_FORCE
+    description: Allow launcher domain binding to replace an existing domain alias when Blocklet Server permits it
+    required: false
+    default: 'false'
+    secure: false
+    shared: false
+  - name: DEBOS_LAUNCH_DOMAIN_ISSUE_CERT
+    description: Ask Blocklet Server to issue a per-domain certificate after binding; keep false when wildcard TLS is used
+    required: false
+    default: 'false'
+    secure: false
+    shared: false
 scripts:
   preStart: node api/hooks/pre-start.js
   preFlight: node api/hooks/pre-flight.js
